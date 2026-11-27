@@ -1,0 +1,537 @@
+{
+  "testedOn": "2026-10-10",
+  "officialTesterSource": "https://gamepadviewer.com/tester.js",
+  "custom": {
+    "passed": 65,
+    "failed": 0,
+    "checks": [
+      {
+        "pass": true,
+        "text": "button-1 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-1 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-1 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-2 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-2 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-2 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-3 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-3 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-3 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-4 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-4 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-4 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-select receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-select pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-select releases"
+      },
+      {
+        "pass": true,
+        "text": "button-start receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-start pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-start releases"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 releases"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right releases"
+      },
+      {
+        "pass": true,
+        "text": "button-meta receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-meta pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-meta releases"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad releases"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0.25"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0.5"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 1"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0.25"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0.5"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 1"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 X movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 Y movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 deadzone"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 X movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 Y movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 deadzone"
+      },
+      {
+        "pass": true,
+        "text": "disconnect hides controls"
+      },
+      {
+        "pass": true,
+        "text": "reconnect shows controls"
+      },
+      {
+        "pass": true,
+        "text": "native dimensions"
+      }
+    ]
+  },
+  "ds4": {
+    "passed": 65,
+    "failed": 0,
+    "checks": [
+      {
+        "pass": true,
+        "text": "button-1 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-1 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-1 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-2 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-2 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-2 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-3 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-3 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-3 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-4 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-4 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-4 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-select receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-select pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-select releases"
+      },
+      {
+        "pass": true,
+        "text": "button-start receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-start pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-start releases"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 releases"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-top releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-bottom releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-left releases"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-dpad-right releases"
+      },
+      {
+        "pass": true,
+        "text": "button-meta receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "button-meta pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "button-meta releases"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad receives pressed"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad pressed visual"
+      },
+      {
+        "pass": true,
+        "text": "touch-pad releases"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0.25"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 0.5"
+      },
+      {
+        "pass": true,
+        "text": "button-left-shoulder-bottom pressure 1"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0.25"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 0.5"
+      },
+      {
+        "pass": true,
+        "text": "button-right-shoulder-bottom pressure 1"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 X movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 Y movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-1 deadzone"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 X movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 Y movement"
+      },
+      {
+        "pass": true,
+        "text": "stick-2 deadzone"
+      },
+      {
+        "pass": true,
+        "text": "disconnect hides controls"
+      },
+      {
+        "pass": true,
+        "text": "reconnect shows controls"
+      },
+      {
+        "pass": true,
+        "text": "native dimensions"
+      }
+    ]
+  },
+  "physicalControllerTested": false
+}

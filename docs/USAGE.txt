@@ -1,0 +1,72 @@
+DualSense OBS Overlay
+
+The original code and documentation are licensed under the MIT License. See LICENSE and NOTICE.md in the repository root for the license text and third-party artwork and trademark notices.
+
+Using the transparent overlay in OBS
+
+1. Add a Browser source, clear Local file, and paste the full file:/// address of overlay/overlay.html into URL. Set the size to 400 × 300 and clear Custom CSS.
+2. Press a button on the controller to activate Gamepad API input. OBS uses the first connected controller by default.
+3. In OBS, right-click the Browser source, select Interact, and click the illustrated touchpad. Choose the input API, controller slot, logo, or green background, then select Apply. OBS remembers settings by source URL. Copy Overlay URL to reuse the configuration elsewhere. Add ?logo=1 to display the PS logo or ?logo=0 for the default capsule-shaped center button. You can also choose the logo in overlay/preview.html in Chrome or Edge, then right-click Open transparent overlay and copy the link.
+4. For two-finger trails, open overlay/overlay.html?input=hid&chroma=1 in desktop Chrome or Edge. Click the illustrated touchpad, select Connect WebHID controller, close the panel, capture the window in OBS, and apply a green Chroma Key filter. OBS Browser sources have no documented HID chooser. Gamepad API mode displays a touchpad click when the browser maps it as a button.
+
+For an Xbox or compatible third-party controller, choose WebHID in the preview and select Connect WebHID controller in Chrome or Edge. A/B/X/Y light the corresponding PlayStation face buttons. Both sticks, the D-pad, shoulders and triggers use the controller’s declared HID layout. Some XUSB drivers report the difference between LT and RT on one axis. Use Gamepad API if the HID device or layout is unavailable.
+
+On supported PlayStation controllers, a touchpad click lights the entire pad. A touch or swipe shows one or two contacts with independent trails. Lifting a finger removes its dot and lets the trail fade. Basic Bluetooth reports include the click but omit coordinates. The page reads feature report 0x05 once to request full input. If it keeps waiting for coordinates, try USB.
+
+Classic Gamepad Viewer setup
+
+1. Set the OBS Browser source URL to
+   https://gamepadviewer.com/?p=1&s=5&sc=0.76&dz=0.09&smeter=1&nocurve=1&soffset=12
+2. Set the source size to 400 × 300.
+3. Open skin.css from skins/with-ps-logo/ or skins/without-ps-logo/ in a text editor and copy the entire file. Replace the source’s Custom CSS with it, save, and refresh the source. For the neutral CSS, you can also open overlay/preview.html, click Select skin CSS, and copy the selection.
+4. Connect the controller and press any button so the browser detects it.
+
+For another controller, change p=1 to p=2, p=3, or p=4. At these settings the controller is about 400 × 234 and vertically centered. For a larger overlay, use 526 × 308 and change sc=0.76 to sc=1.
+
+This CSS targets classic Gamepad Viewer and embeds all SVGs. Replace any older gamepadobs.com CSS in full. Pasting the CSS directly requires no image uploads or CSS hosting.
+
+Sharing a hosted CSS URL
+
+Host skin.css at a public HTTPS URL, URL-encode that address, and substitute it for ENCODED_CSS_URL below. The embedded graphics make the skin.css file self-contained.
+
+https://gamepadviewer.com/?p=1&sc=0.76&dz=0.09&smeter=1&nocurve=1&soffset=12&css=ENCODED_CSS_URL
+
+Preview and local files
+
+Open overlay/preview.html in Chrome or Edge. Use its buttons and sliders for manual testing, or drag across the illustrated touchpad to draw a trail. Open overlay/overlay.html to show the transparent controller. Each page reads the controller independently and includes its own copy of the shared script and artwork.
+
+Use the Show PS logo option in the preview or add ?logo=1 to the overlay URL. After editing src/controller.js, run python3 scripts/package.py from the repository root to rebuild the pages and dist/dualsense.zip.
+
+Artwork and input behavior
+
+- The skin uses the recovered SVG outline, touchpad pattern, buttons, and sticks, along with gray strokes, translucent backgrounds, yellow-gray button gradients, yellow-brown stick gradients, and white stick indicators.
+- Centered and disconnected sticks use an opaque #202020 fill to cover the artwork underneath. Pressing L3 or R3 lights the corresponding fixed socket rim until release.
+- The skin displays the four face buttons, D-pad, L1/R1, L3/R3, Share/Options, PS button, and touchpad click.
+- In the local preview and overlay, the cap and white dot move with stick deflection. The dot also moves across the cap until its center reaches the cap outline at full deflection. The highlight deepens as the stick moves farther.
+- The stick dead zone is 0.09. Diagonal travel is limited to a circle. Trigger pressure fills each trigger from bottom to top.
+- The classic CSS skin shows whole-stick movement and click highlights. The local pages also show relative dot movement and color changes with deflection.
+- The overlay shows when a controller disconnects and updates when it reconnects.
+
+The input handling was written for this adaptation. The original site’s complete CSS could not be recovered, so some idle colors, pressed states, and trigger fill directions may differ.
+
+Validation
+
+The skin loaded on the classic Gamepad Viewer page with the expected dimensions, scale, and embedded artwork. Tests against its tester.js and style.css passed 65 checks each for custom and DS4 modes. Checks covered button presses and releases, stick movement and dead zones, trigger pressure at 0/25/50/100%, disconnection, and reconnection.
+
+Manual preview buttons, sliders, reset, and CSS selection were checked. Simulated WebHID reports verified touch contacts, clicks, and disconnection on the standalone overlay. Operation with a physical controller and a specific game still requires testing.
+
+Files in the repository
+
+skins/                    Two classic stylesheets, each with its own SVG layers
+overlay/preview.html      Standalone preview with manual controls
+overlay/overlay.html      Standalone transparent controller display
+src/controller.js         Shared Gamepad API, WebHID, and rendering code
+src/xbox-hid.js            Xbox-compatible HID report reader
+docs/preview.webp         Side-by-side preview of the controller at rest and with input
+docs/source-colors.json   Recovered color values. Editing these does not regenerate CSS.
+docs/validation.json      Compatibility check results
+
+Gamepad Viewer format references
+
+https://gamepadviewer.com/#docs
+https://gist.github.com/mrmcpowned/31eddbc3f8344ee69799

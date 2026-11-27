@@ -1,0 +1,12 @@
+{
+  "--stroke-color": "#AAA",
+  "--bg-color": "#0000004d",
+  "--button-start-color": "#c3c300",
+  "--button-end-color": "#e3e3e3",
+  "--joystick-start-color": "#c3c300",
+  "--joystick-end-color": "#591B13",
+  "--joystick-point": "#FFFFFF",
+  "--touch_pad_dot_opacity": "0.2",
+  "--l2-fill-color": "#c3c300",
+  "--r2-fill-color": "#c3c300"
+}
